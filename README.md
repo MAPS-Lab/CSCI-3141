@@ -114,12 +114,17 @@ Released documents are PDFs that GitHub previews in the browser.
   - [Lecture slides](week-11/Class%20B/class-20-slides.pdf)
   - [Lecture notes](week-11/Class%20B/class-20-notes.pdf)
   - [Integrated Lab 11 · Testing clusters in plant and seed traits](week-11/Assessment/week-11-lab.pdf)
+- Week 12, Class A, *Outlier Detection*
+  - [Lecture slides](week-12/Class%20A/class-21-slides.pdf)
+  - [Lecture notes](week-12/Class%20A/class-21-notes.pdf)
+  - [Integrated Lab 12 · Environmental early warning](week-12/Assessment/week-12-lab.pdf)
+- Week 12, Class B, *Deployment and Responsible Use*
+  - [Lecture slides](week-12/Class%20B/class-22-slides.pdf)
+  - [Lecture notes](week-12/Class%20B/class-22-notes.pdf)
 - Make-up assessments, in `makeup`
   - [Make-up Lab 1 · Forecasting river flow and hydroelectric output](makeup/makeup-lab-1.pdf)
   - [Make-up Lab 2 · Thresholds and costs in wildfire response](makeup/makeup-lab-2.pdf)
   - [Make-up Assignment 1 · Does a Model of Pipeline Interruptions Survive Deployment?](makeup/makeup-assignment-1.pdf)
-
-Links for the remaining classes and labs are added as they are released.
 
 Each `week-XX` folder holds the week's first and second class in `Class A` and
 `Class B`, released handouts and quiz sample questions in `Assessment`, and, in
