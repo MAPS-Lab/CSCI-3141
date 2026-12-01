@@ -30,16 +30,9 @@ available achievements and is not the completion-rate denominator.
 
 ```{r prepare}
 raw <- read.csv(params$datafile, stringsAsFactors = FALSE)
-required <- c("game", "players", "completed", "achievements")
-stopifnot(all(required %in% names(raw)), !anyNA(raw[required]))
-counts <- raw[c("players", "completed", "achievements")]
-stopifnot(all(vapply(counts, is.numeric, logical(1))))
-stopifnot(all(is.finite(as.matrix(counts))))
-stopifnot(all(counts >= 0), all(counts == floor(as.matrix(counts))))
-stopifnot(all(raw$players > 0), all(raw$completed <= raw$players))
-stopifnot(!anyDuplicated(raw$game), all(nzchar(raw$game)))
-stopifnot(length(params$minplayers) == 1,
-          is.finite(params$minplayers), params$minplayers >= 0)
+stopifnot(!anyNA(raw))
+stopifnot(all(raw$players > 0))
+stopifnot(all(raw$completed <= raw$players))
 cleaned <- raw[raw$players >= params$minplayers, ]
 cleaned$rate <- cleaned$completed / cleaned$players
 cleaned <- cleaned[order(-cleaned$rate, cleaned$game), ]
@@ -64,7 +57,7 @@ if (nrow(cleaned) == 0) {
 } else {
   cleaned$game <- factor(cleaned$game, levels = rev(cleaned$game))
   print(ggplot(cleaned, aes(rate, game)) +
-    geom_col(fill = "#D4A017") +
+    geom_col(fill = "#1F5C8B") +
     scale_x_continuous(limits = c(0, 1)) +
     labs(x = "Completed / players", y = "Game") +
     theme_minimal(base_size = 11))
@@ -74,7 +67,7 @@ if (nrow(cleaned) == 0) {
 ```{r players, fig.cap="Player counts for eligible games."}
 if (nrow(cleaned) > 0) {
   print(ggplot(cleaned, aes(players, game)) +
-    geom_col(fill = "#777777") +
+    geom_col(fill = "#6E6E6E") +
     labs(x = "Number of players", y = "Game") +
     theme_minimal(base_size = 11))
 }

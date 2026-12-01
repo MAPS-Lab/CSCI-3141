@@ -31,7 +31,7 @@ with sample standard deviation `r sprintf("%.3f", sd(dat$Sepal.Length))` cm.
 
 ## A compact summary
 
-```{r summary}
+```{r species-summary}
 summary_table <- dat |>
   group_by(Species) |>
   summarise(
@@ -51,9 +51,9 @@ edges <- seq(4.25, 8.25, length.out = 11)
 ggplot(dat, aes(Sepal.Length)) +
   geom_histogram(
     breaks = edges, closed = "left",
-    fill = "#D4A017", colour = "white"
+    fill = "#6E6E6E", colour = "white"
   ) +
-  labs(x = "Sepal length (cm)", y = "Number of flowers") +
+  labs(x = "Sepal length (cm)", y = "Count") +
   theme_minimal(base_size = 11)
 ```
 
@@ -63,7 +63,7 @@ combines species. Its bin edges avoid the recorded
 
 ```{r boxplot, fig.cap="Sepal lengths by species."}
 ggplot(dat, aes(Species, Sepal.Length)) +
-  geom_boxplot(fill = "#D4A017", width = 0.55) +
+  geom_boxplot(fill = "#F2F2F2", width = 0.55) +
   labs(x = "Species", y = "Sepal length (cm)") +
   theme_minimal(base_size = 11)
 ```
