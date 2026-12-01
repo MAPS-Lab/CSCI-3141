@@ -38,7 +38,7 @@ Released documents are PDFs that GitHub previews in the browser.
 - Cheatsheets
   - [R cheatsheet](cheatsheets/r-cheatsheet.pdf)
   - [Python cheatsheet](cheatsheets/python-cheatsheet.pdf)
-- Week 1, Class A, *Course Orientation and the Data Science Process*
+- Week 1, Class A, *Course Orientation & Data Science Process*
   - [Lecture slides](week-01/Class%20A/class-01-slides.pdf)
   - [Lecture notes](week-01/Class%20A/class-01-notes.pdf)
 - Week 1, Class B, *Summarizing Data*
@@ -131,9 +131,10 @@ Each `week-XX` folder holds the week's first and second class in `Class A` and
 `Class B`, released handouts and quiz sample questions in `Assessment`, and, in
 some weeks, the notebooks run in class in `extras`. Week 6 teaches one class, in
 `Class A`, followed by a midterm revision session. Week 7's `Class A` is the
-midterm, so that week's class is in `Class B`. Course-wide documents are under
-`assets/`. An empty folder holds documents not yet released and sets no
-requirement.
+midterm, so that week's class is in `Class B`. The syllabus is under `assets/`,
+the R and Python cheatsheets under `cheatsheets/`, and the make-up labs and
+assignment under `makeup/`. Week 7's `Assessment` folder stays empty, because
+Weeks 6 and 7 carry no lab.
 
 ## What you will learn
 
@@ -260,7 +261,9 @@ to pass the course.
 Labs are due seven calendar days after the integrated session, before 16:05
 Halifax time (the usual Class B start), even in weeks without a meeting. Lab 09
 opened before Fall Break and falls due at the first Class B after it.
-Assignments follow the release and due dates in the syllabus. Labs give regular
+Assignments follow the release and due dates in the syllabus. The make-up
+labs and assignment fall due on December 9, the last day of classes, the labs
+before 16:05 and the assignment at 23:59. Labs give regular
 practice with current methods, and the assignments ask for a complete analysis
 with growing responsibility for preparation, method choice, interpretation, and
 reproducibility. Each handout sets the dataset, required files, format, rubric,
@@ -273,7 +276,9 @@ Registrar schedules the final examination.
 Your labs and assignments become a portfolio. A reader should find the question,
 the data, the analysis, and the conclusion without you explaining the files in
 person. Your assessment repository uses `labs/lab-01/`, `labs/lab-02/`, and so
-on, and `assignments/assignment-01/` onward. Each folder holds its handout's
+on, and `assignments/assignment-01/` onward. Make-up work goes in
+`labs/makeup-lab-1/`, `labs/makeup-lab-2/` and
+`assignments/makeup-assignment-1/`. Each folder holds its handout's
 files and a `README.md` that records the version to be graded. Course-repository
 issues and pull requests are not submissions.
 
