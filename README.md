@@ -121,6 +121,7 @@ Released documents are PDFs that GitHub previews in the browser.
 - Week 12, Class B, *Deployment and Responsible Use*
   - [Lecture slides](week-12/Class%20B/class-22-slides.pdf)
   - [Lecture notes](week-12/Class%20B/class-22-notes.pdf)
+  - [Quiz 04 sample questions, with answers](week-12/Assessment/quiz-04-sample-questions.pdf)
 - Make-up assessments, in `makeup`
   - [Make-up Lab 1 · Forecasting river flow and hydroelectric output](makeup/makeup-lab-1.pdf)
   - [Make-up Lab 2 · Thresholds and costs in wildfire response](makeup/makeup-lab-2.pdf)
